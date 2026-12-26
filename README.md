@@ -18,3 +18,29 @@ Painel interativo de vendas em Python com **Streamlit** e **Plotly**, integrado 
 ```bash
 git clone https://github.com/gabrielnascimento1/data-pilot.git
 ```
+
+2. Instale as dependências:
+```bash
+pip install -r requirements.txt
+```
+
+3. Configure as variáveis de ambiente (copie `.env.example` para `.env` e preencha sua chave da **OpenRouter** apenas no arquivo local `.env`, sem subir para o GitHub):
+```env
+OPENROUTER_API_KEY=
+OPENROUTER_MODEL=openrouter/free
+```
+
+4. Execute a aplicação:
+```bash
+streamlit run app.py
+```
+
+## Ferramentas do agente
+O agente em `src/agent.py` consulta as funções calculadas em Python (`src/metrics.py`) via *function calling* para responder sem inventar números.
+
+## Melhoria escolhida
+Evolução de **portfólio e documentação**, com `README.md` estruturado, `.env.example`, `.gitignore` e capturas de tela (`painel-data-pilot.png` e `chat-data-pilot.png`), além da visualização de lucro/margem já presente no painel.
+
+## Prints do projeto
+![Painel Data Pilot](painel-data-pilot.png)
+![Conversa Data Pilot](chat-data-pilot.png)
