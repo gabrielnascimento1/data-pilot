@@ -4,8 +4,8 @@ Painel interativo de vendas em Python com **Streamlit** e **Plotly**, integrado 
 
 ## Origem dos dados
 
-- Base original: `data/Vendas.xlsx`
-- Base limpa consumida pela aplicação: `data/vendas_clean.csv` (lida com separador `;` e vírgula decimal)
+- Base original: `dados/Vendas.xlsx`
+- Base limpa consumida pela aplicação: `dados/vendas_clean.csv` (lida com separador `;` e vírgula decimal)
 - Camadas do projeto:
   - `src/prep.py`: limpeza e preparação dos dados
   - `src/metrics.py`: funções de cálculo de métricas (ex.: `carregar_dados`, `receita_total`, `total_pedidos`, `ticket_medio`, `lucro_total`, `margem_lucro`, `receita_por_mes`)
@@ -15,6 +15,6 @@ Painel interativo de vendas em Python com **Streamlit** e **Plotly**, integrado 
 ## Como instalar, configurar e rodar
 
 1. Clone o repositório e entre na pasta do projeto:
-   ```bash
-   git clone [https://github.com/SEU_USUARIO/data-pilot.git](https://github.com/SEU_USUARIO/data-pilot.git)
-   cd data-pilot
+```bash
+git clone https://github.com/gabrielnascimento1/data-pilot.git
+```
