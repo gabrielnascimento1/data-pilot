@@ -1,0 +1,7 @@
+streamlit
+plotly
+openai
+python-dotenv
+pandas
+openpyxl
+pyarrow
