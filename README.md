@@ -4,8 +4,8 @@ Painel interativo de vendas em Python com **Streamlit** e **Plotly**, integrado 
 
 ## Origem dos dados
 
-- Base original: `dados/Vendas.xlsx`
-- Base limpa consumida pela aplicação: `dados/vendas_clean.csv` (lida com separador `;` e vírgula decimal)
+- Base original: `data/Vendas.xlsx`
+- Base limpa consumida pela aplicação: `data/vendas_clean.csv` (lida com separador `;` e vírgula decimal)
 - Camadas do projeto:
   - `src/prep.py`: limpeza e preparação dos dados
   - `src/metrics.py`: funções de cálculo de métricas (ex.: `carregar_dados`, `receita_total`, `total_pedidos`, `ticket_medio`, `lucro_total`, `margem_lucro`, `receita_por_mes`)
@@ -38,8 +38,13 @@ streamlit run app.py
 ## Ferramentas do agente
 O agente em `src/agent.py` consulta as funções calculadas em Python (`src/metrics.py`) via *function calling* para responder sem inventar números.
 
-## Melhoria escolhida
-Evolução de **portfólio e documentação**, com `README.md` estruturado, `.env.example`, `.gitignore` e capturas de tela (`painel-data-pilot.png` e `chat-data-pilot.png`), além da visualização de lucro/margem já presente no painel.
+-"Qual foi o faturamento total das vendas?"
+- "Quantos pedidos foram registrados na base?"
+- "Qual é o ticket médio por venda?"
+- "Quanto tivemos de lucro total e qual é a margem percentual?"
+- "Me dê um resumo completo dos principais indicadores de vendas."
+
+
 
 ## Prints do projeto
 ![Painel Data Pilot](painel-data-pilot.png)
