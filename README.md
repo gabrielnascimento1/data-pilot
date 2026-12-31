@@ -38,7 +38,7 @@ streamlit run app.py
 ## Ferramentas do agente
 O agente em `src/agent.py` consulta as funções calculadas em Python (`src/metrics.py`) via *function calling* para responder sem inventar números.
 
--"Qual foi o faturamento total das vendas?"
+- "Qual foi o faturamento total das vendas?"
 - "Quantos pedidos foram registrados na base?"
 - "Qual é o ticket médio por venda?"
 - "Quanto tivemos de lucro total e qual é a margem percentual?"
